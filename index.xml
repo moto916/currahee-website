@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Currahee Risk Management</title>
+    <link>https://curraheeriskmanagement.com/</link>
+      <atom:link href="https://curraheeriskmanagement.com/index.xml" rel="self" type="application/rss+xml" />
+    <description>Currahee Risk Management</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>© 2026 Currahee Risk Management</copyright>
+    <image>
+      <url>https://curraheeriskmanagement.com/media/icon_hu6f8f60d0b9c95755d2ab1ecb0697efa7_389829_512x512_fill_lanczos_center_2.png</url>
+      <title>Currahee Risk Management</title>
+      <link>https://curraheeriskmanagement.com/</link>
+    </image>
+    
+    <item>
+      <title></title>
+      <link>https://curraheeriskmanagement.com/admin/config.yml</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://curraheeriskmanagement.com/admin/config.yml</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>About</title>
+      <link>https://curraheeriskmanagement.com/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://curraheeriskmanagement.com/about/</guid>
+      <description>&lt;p&gt;TODO: the firm&amp;rsquo;s story in a paragraph: why it was founded and what it stands for.&lt;/p&gt;
+&lt;h2 id=&#34;leadership&#34;&gt;Leadership&lt;/h2&gt;
+&lt;p&gt;TODO: name, title and a short biography for each principal. Photos can be saved in this folder and added with &lt;code&gt;![Name](photo.jpg)&lt;/code&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;credentials&#34;&gt;Credentials&lt;/h2&gt;
+&lt;p&gt;TODO: licenses, certifications, insurance and affiliations that clients look for. Delete this section if it does not apply.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Contact</title>
+      <link>https://curraheeriskmanagement.com/contact/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://curraheeriskmanagement.com/contact/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Services</title>
+      <link>https://curraheeriskmanagement.com/services/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://curraheeriskmanagement.com/services/</guid>
+      <description>&lt;p&gt;TODO: a short paragraph on how the firm works with clients.&lt;/p&gt;
+&lt;h2 id=&#34;todo-service-one&#34;&gt;TODO: Service one&lt;/h2&gt;
+&lt;p&gt;TODO: what it is, who it is for, and what the client receives at the end.&lt;/p&gt;
+&lt;h2 id=&#34;todo-service-two&#34;&gt;TODO: Service two&lt;/h2&gt;
+&lt;p&gt;TODO: what it is, who it is for, and what the client receives at the end.&lt;/p&gt;
+&lt;h2 id=&#34;todo-service-three&#34;&gt;TODO: Service three&lt;/h2&gt;
+&lt;p&gt;TODO: what it is, who it is for, and what the client receives at the end.&lt;/p&gt;
+&lt;p&gt;To discuss an engagement, please &lt;a href=&#34;https://curraheeriskmanagement.com/contact/&#34;&gt;get in touch&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

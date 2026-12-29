@@ -1,0 +1,18 @@
+{
+  "name": "Currahee Risk Management",
+  "short_name": "Currahee Risk Management",
+  "lang": "en-us",
+  "theme_color": "#4caf50",
+  "background_color": "#4caf50",
+  "icons": [{
+    "src": "/media/icon_hu6f8f60d0b9c95755d2ab1ecb0697efa7_389829_192x192_fill_lanczos_center_2.png",
+    "sizes": "192x192",
+    "type": "image/png"
+    }, {
+    "src": "/media/icon_hu6f8f60d0b9c95755d2ab1ecb0697efa7_389829_512x512_fill_lanczos_center_2.png",
+    "sizes": "512x512",
+    "type": "image/png"
+     }],
+  "display": "standalone",
+  "start_url": "/?utm_source=web_app_manifest"
+}
